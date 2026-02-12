@@ -1,0 +1,20 @@
+# Mengabaikan file sistem Linux & Mac
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Mengabaikan folder konfigurasi Antigravity (jika ada)
+.antigravity/
+antigravity.log
+*.log
+
+# Mengabaikan folder konfigurasi editor (VS Code / Sublime)
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Mengabaikan file temporer / cache
+*.tmp
+*.temp
+.cache/
